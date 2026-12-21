@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AK Garage | Car Accessories, PPF, Detailing &amp; Car Care</title>
+<meta name="description" content="AK Garage – premium car accessories, alloy wheels, PPF, ceramic coating, painting, engine oil and professional installation, all under one roof.">
+<style>
+/* ===== THEME VARIABLES ===== */
+:root{--black:#101010;--char:#1C1C1C;--silver:#C0C0C0;--white:#fff;--accent:#ff5a1f;--accent2:#e03e00;--r:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:var(--black);color:var(--silver);line-height:1.65}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1180px,92%);margin:auto}
+section{padding:90px 0}
+.alt{background:var(--char)}
+h1,h2,h3{color:var(--white);line-height:1.2}
+.eyebrow{color:var(--accent);text-transform:uppercase;letter-spacing:3px;font-size:.8rem;font-weight:700;margin-bottom:10px}
+.sec-head{text-align:center;max-width:680px;margin:0 auto 50px}
+.sec-head h2{font-size:clamp(1.7rem,3.5vw,2.5rem)}
+.sec-head p{margin-top:12px}
+.btn{display:inline-block;padding:13px 28px;border-radius:50px;font-weight:600;border:2px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer;font-size:.95rem;transition:.3s}
+.btn:hover{background:var(--accent2);border-color:var(--accent2);transform:translateY(-3px);box-shadow:0 10px 24px rgba(255,90,31,.35)}
+.btn.ghost{background:transparent;color:var(--white);border-color:var(--silver)}
+.btn.ghost:hover{background:var(--white);color:var(--black);border-color:var(--white);box-shadow:none}
+.btn.sm{padding:9px 20px;font-size:.85rem}
+
+/* ===== NAVIGATION ===== */
+header{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(16,16,16,.92);backdrop-filter:blur(10px);border-bottom:1px solid #2a2a2a}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:10px;color:var(--white);font-weight:800;font-size:1.25rem;letter-spacing:1px}
+.logo span.mark{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;width:40px;height:40px;border-radius:10px;display:grid;place-items:center;font-size:1rem}
+.logo em{color:var(--accent);font-style:normal}
+nav ul{display:flex;gap:26px;align-items:center}
+nav a{font-size:.92rem;transition:.3s;position:relative}
+nav a:not(.btn):hover{color:var(--white)}
+nav a:not(.btn)::after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:0;background:var(--accent);transition:.3s}
+nav a:not(.btn):hover::after{width:100%}
+.burger{display:none;background:none;border:0;color:#fff;font-size:1.8rem;cursor:pointer}
+
+/* ===== HERO ===== */
+.hero{min-height:100vh;display:flex;align-items:center;padding-top:72px;background:linear-gradient(90deg,rgba(16,16,16,.92) 20%,rgba(16,16,16,.45)),url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1800&q=80") center/cover,var(--char)}
+.hero h1{font-size:clamp(2.2rem,6vw,4.2rem);max-width:760px}
+.hero h1 span{color:var(--accent)}
+.hero p{max-width:600px;margin:22px 0 32px;font-size:1.1rem;color:#ddd}
+.hero .btns{display:flex;gap:14px;flex-wrap:wrap}
+
+/* ===== CARDS (accessories, services) ===== */
+.grid{display:grid;gap:26px;grid-template-columns:repeat(auto-fit,minmax(285px,1fr))}
+.card{background:var(--char);border:1px solid #2c2c2c;border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:.35s}
+.alt .card{background:var(--black)}
+.card:hover{transform:translateY(-8px);border-color:var(--accent);box-shadow:0 18px 40px rgba(0,0,0,.5)}
+.thumb{height:200px;overflow:hidden;background:linear-gradient(135deg,#2a2a2a,#111)}
+.thumb img{width:100%;height:100%;object-fit:cover;transition:.6s}
+.card:hover .thumb img{transform:scale(1.08)}
+.card .body{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:1.2rem}
+.card ul{font-size:.9rem;margin:4px 0 10px}
+.card li{padding-left:18px;position:relative}
+.card li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:700}
+.card .btn{margin-top:auto;align-self:flex-start}
+
+/* ===== WHY US ===== */
+.why{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.why div{padding:28px;border-radius:var(--r);background:var(--black);border:1px solid #2c2c2c;transition:.3s}
+.why div:hover{border-color:var(--accent);transform:translateY(-5px)}
+.why .ic{font-size:2rem;width:56px;height:56px;display:grid;place-items:center;border-radius:50%;background:rgba(255,90,31,.12);margin-bottom:14px}
+.why h3{font-size:1.1rem;margin-bottom:6px}
+
+/* ===== ABOUT ===== */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.about .pic{border-radius:var(--r);overflow:hidden;border:1px solid #333;min-height:360px;background:linear-gradient(135deg,#2a2a2a,#111)}
+.about .pic img{width:100%;height:100%;min-height:360px;object-fit:cover}
+.about h2{font-size:clamp(1.7rem,3.5vw,2.4rem);margin-bottom:18px}
+.about p{margin-bottom:14px}
+
+/* ===== GALLERY ===== */
+.gallery{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));grid-auto-rows:210px}
+.gallery figure{position:relative;overflow:hidden;border-radius:12px;background:linear-gradient(135deg,#2a2a2a,#111)}
+.gallery figure.big{grid-row:span 2}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:.6s}
+.gallery figcaption{position:absolute;inset:auto 0 0 0;padding:30px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.85));color:#fff;font-weight:600;transform:translateY(100%);transition:.4s}
+.gallery figure:hover img{transform:scale(1.1)}
+.gallery figure:hover figcaption{transform:none}
+
+/* ===== TESTIMONIALS ===== */
+.quote{padding:28px;background:var(--char);border-radius:var(--r);border-top:3px solid var(--accent)}
+.stars{color:#ffb400;letter-spacing:3px;margin-bottom:10px}
+.quote p{color:#ddd;font-style:italic;margin-bottom:14px}
+.quote b{color:var(--white)}
+.note{text-align:center;font-size:.82rem;margin-top:24px;opacity:.7}
+
+/* ===== CONTACT ===== */
+.contact{display:grid;grid-template-columns:1fr 1.1fr;gap:40px}
+.info li{margin-bottom:14px;display:flex;gap:12px}
+.info li b{color:var(--white);display:block}
+.map{margin-top:20px;height:230px;border-radius:var(--r);border:1px dashed #555;display:grid;place-items:center;text-align:center;padding:20px;font-size:.9rem;background:var(--black)}
+.wa{background:#25D366;border-color:#25D366;margin-top:18px}
+.wa:hover{background:#1da851;border-color:#1da851;box-shadow:0 10px 24px rgba(37,211,102,.3)}
+form{background:var(--black);padding:30px;border-radius:var(--r);border:1px solid #2c2c2c;display:grid;gap:14px}
+label{font-size:.85rem;color:var(--white)}
+input,select,textarea{width:100%;padding:12px 14px;margin-top:5px;border-radius:8px;border:1px solid #3a3a3a;background:var(--char);color:#fff;font:inherit}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--accent);border-color:transparent}
+.fnote{font-size:.8rem;opacity:.7}
+
+/* ===== FOOTER ===== */
+footer{background:#0a0a0a;padding:60px 0 20px;border-top:1px solid #2a2a2a}
+.fgrid{display:grid;gap:34px;grid-template-columns:1.4fr 1fr 1fr 1.2fr;margin-bottom:34px}
+footer h4{color:var(--white);margin-bottom:14px}
+footer li{margin-bottom:8px;font-size:.92rem}
+footer a:hover{color:var(--accent)}
+.social{display:flex;gap:10px;margin-top:16px}
+.social a{width:38px;height:38px;border-radius:50%;border:1px solid #444;display:grid;place-items:center;font-weight:700;font-size:.8rem;transition:.3s}
+.social a:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+.copy{text-align:center;font-size:.85rem;border-top:1px solid #222;padding-top:18px}
+
+/* ===== FLOATING BUTTONS ===== */
+.float{position:fixed;right:20px;z-index:90;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:1.3rem;box-shadow:0 8px 20px rgba(0,0,0,.5);transition:.3s;border:0;cursor:pointer}
+#wa-float{bottom:84px;background:#25D366}
+#top{bottom:20px;background:var(--accent);opacity:0;pointer-events:none}
+#top.show{opacity:1;pointer-events:auto}
+.float:hover{transform:translateY(-4px)}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:900px){
+ .burger{display:block}
+ nav ul{position:absolute;top:72px;left:0;right:0;flex-direction:column;background:var(--black);padding:0 0;max-height:0;overflow:hidden;transition:.4s;gap:18px}
+ nav ul.open{max-height:480px;padding:24px 0;border-bottom:1px solid #2a2a2a}
+ .about,.contact{grid-template-columns:1fr}
+ .fgrid{grid-template-columns:1fr 1fr}
+ section{padding:64px 0}
+}
+@media(max-width:560px){.fgrid{grid-template-columns:1fr}.gallery figure.big{grid-row:auto}}
+</style>
+</head>
+<body>
+
+<!-- ===== HEADER / NAVIGATION ===== -->
+<header>
+ <div class="wrap nav">
+  <a href="#home" class="logo" aria-label="AK Garage home"><span class="mark">AK</span>AK <em>GARAGE</em></a>
+  <nav aria-label="Main navigation">
+   <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false">☰</button>
+   <ul id="menu">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About Us</a></li>
+    <li><a href="#accessories">Accessories</a></li>
+    <li><a href="#services">Our Services</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#contact">Contact Us</a></li>
+    <li><a href="#contact" class="btn sm">Book Your Service</a></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+
+<main>
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+ <div class="wrap">
+  <p class="eyebrow">AK Garage · Accessories &amp; Car Care</p>
+  <h1>Upgrade Your Drive. <span>Elevate Your Style.</span></h1>
+  <p>Everything your car needs, from premium accessories to professional protection and care. We make every drive more comfortable, stylish, and special.</p>
+  <div class="btns">
+   <a href="#accessories" class="btn">Explore Accessories</a>
+   <a href="#contact" class="btn ghost">Book an Appointment</a>
+  </div>
+ </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="alt" id="about">
+ <div class="wrap about">
+  <div class="pic"><img loading="lazy" src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=80" alt="Car being worked on inside a clean workshop" onerror="this.style.display='none'"></div>
+  <div>
+   <p class="eyebrow">About Us</p>
+   <h2>More Than Accessories. We Care About Your Car.</h2>
+   <p>We started AK Garage because we love cars. Not just driving them, but looking after them. To us, a car isn't only a way to get from A to B. It's something you spend hours in, something you're proud of, and it deserves proper care.</p>
+   <p>Whether you want a fresh set of alloys, a layer of protection on new paint, or just the right engine oil, we'll listen first and then suggest what actually suits your car and your budget.</p>
+   <p>Our goal is simple: help you make your car feel like yours, without compromising on quality, comfort, or reliability.</p>
+   <a href="#contact" class="btn">Visit Us</a>
+  </div>
+ </div>
+</section>
+
+<!-- ===== ACCESSORIES ===== -->
+<section id="accessories">
+ <div class="wrap">
+  <div class="sec-head"><p class="eyebrow">Accessories</p><h2>Find Something Your Car Will Love</h2><p>From the wheels to the dashboard, pick what suits your style.</p></div>
+  <div class="grid">
+   <article class="card"><div class="thumb"><img loading="lazy" src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&w=800&q=80" alt="Premium alloy wheel on a sports car" onerror="this.style.display='none'"></div><div class="body"><h3>Alloy Wheels</h3><p>Sporty, premium or luxury designs in different sizes and finishes. Change the whole look of your car in a single visit.</p><a href="#contact" class="btn ghost sm">Explore More</a></div></article>
+   <article class="card"><div class="thumb"><img loading="lazy" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80" alt="Premium car interior with leather seats" onerror="this.style.display='none'"></div><div class="body"><h3>Interior Accessories</h3><p>Seat covers, floor mats, steering wheel covers, ambient lighting, dashboard accessories and organizers, for a cabin that feels better every day.</p><a href="#contact" class="btn ghost sm">Explore More</a></div></article>
+   <article class="card"><div class="thumb"><img loading="lazy" src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=800&q=80" alt="Modified car with exterior styling accessories" onerror="this.style.display='none'"></div><div class="body"><h3>Exterior Accessories</h3><p>Body kits, spoilers, chrome accents, door visors and guards. Add some personality and a bit of extra protection.</p><a href="#contact" class="btn ghost sm">Explore More</a></div></article>
+   <article class="card"><div class="thumb"><img loading="lazy" src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=800&q=80" alt="Car with bright LED headlights at night" onerror="this.style.display='none'"></div><div class="body"><h3>Car Lighting</h3><p>LED headlights, fog lamps, DRLs, tail lights and interior LEDs. See better at night and look sharper in the day.</p><a href="#contact" class="btn ghost sm">Explore More</a></div></article>
+   <article class="card"><div class="thumb"><img loading="lazy" src="https://images.unsplash.com/photo-1507136566006-cfc505b114fc?auto=format&fit=crop&w=800&q=80" alt="Car dashboard with touchscreen infotainment" onerror="this.style.display='none'"></div><div class="body"><h3>Audio &amp; Electronics</h3><p>Touchscreen systems, speakers, subwoofers, parking sensors, reverse cameras and dash cams. Smarter, safer, more fun drives.</p><a href="#contact" class="btn ghost sm">Explore More</a></div></article>
+  </div>
+ </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section class="alt" id="services">
+ <div class="wrap">
+  <div class="sec-head"><p class="eyebrow">Our Services</p><h2>Professional Care, Done Properly</h2><p>Skilled hands, good products and honest advice for your car.</p></div>
+  <div class="grid">
+   <article class="card"><div class="thumb"><img loading="lazy" src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&w=800&q=80" alt="Car being professionally painted" onerror="this.style.display='none'"></div><div class="body"><h3>Car Painting</h3><p>Give your car a fresh new identity with professional painting services. From restoring its original shine to choosing a completely new look, we take care of every detail.</p><ul><li>Full-body painting</li><li>Scratch removal</li><li>Dent repair and repainting</li><li>Custom colour options</li><li>Paint restoration</li></ul><a href="#contact" class="btn sm">Book This Service</a></div></article>
+   <article class="card"><div class="thumb"><img loading="lazy" src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=800&q=80" alt="Glossy car protected with paint protection film" onerror="this.style.display='none'"></div><div class="body"><h3>Car PPF (Paint Protection Film)</h3><p>Your car deserves protection that lasts. Our premium Paint Protection Film helps protect your vehicle's original paint from everyday road damage while maintaining its beautiful finish.</p><ul><li>Gloss PPF</li><li>Matte PPF</li><li>Premium paint protection</li><li>Headlight PPF</li><li>Full-body PPF</li></ul><a href="#contact" class="btn sm">Book This Service</a></div></article>
+   <article class="card"><div class="thumb"><img loading="lazy" src="https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?auto=format&fit=crop&w=800&q=80" alt="Car detailing and polishing" onerror="this.style.display='none'"></div><div class="body"><h3>Detailing &amp; Ceramic Coating</h3><p>Bring back that showroom feeling. Our detailing and ceramic coating services help keep your car clean, glossy, and protected.</p><ul><li>Exterior detailing</li><li>Interior deep cleaning</li><li>Ceramic coating</li><li>Paint correction</li><li>Polishing</li></ul><a href="#contact" class="btn sm">Book This Service</a></div></article>
+   <article class="card"><div class="thumb"><img loading="lazy" src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=800&q=80" alt="Engine oil being poured into a car engine" onerror="this.style.display='none'"></div><div class="body"><h3>Engine Oil &amp; Lubricants</h3><p>Keep your engine running smoothly with the right oil and regular maintenance. We help you choose products suitable for your vehicle.</p><ul><li>Engine oil</li><li>Synthetic engine oil</li><li>Semi-synthetic oil</li><li>Oil filters</li><li>Engine additives</li><li>Regular oil change services</li></ul><a href="#contact" class="btn sm">Book This Service</a></div></article>
+   <article class="card"><div class="thumb"><img loading="lazy" src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=800&q=80" alt="Technician fitting car accessories in a workshop" onerror="this.style.display='none'"></div><div class="body"><h3>Accessories Installation</h3><p>Bought something new for your car? Let our team install it professionally so you can enjoy it without the hassle.</p><ul><li>Alloy fitting</li><li>Lighting installation</li><li>Audio system installation</li><li>Interior accessories fitting</li><li>Exterior accessories fitting</li></ul><a href="#contact" class="btn sm">Book This Service</a></div></article>
+  </div>
+ </div>
+</section>
+
+<!-- ===== WHY CHOOSE US ===== -->
+<section>
+ <div class="wrap">
+  <div class="sec-head"><p class="eyebrow">Why AK Garage</p><h2>Why Car Owners Trust Us</h2></div>
+  <div class="why">
+   <div><div class="ic">🏆</div><h3>Quality Products</h3><p>Carefully selected accessories from trusted brands.</p></div>
+   <div><div class="ic">🔧</div><h3>Skilled Professionals</h3><p>Experienced technicians who understand your vehicle.</p></div>
+   <div><div class="ic">😊</div><h3>Customer Satisfaction</h3><p>We focus on making every customer happy.</p></div>
+   <div><div class="ic">💰</div><h3>Affordable Pricing</h3><p>Premium quality at reasonable prices.</p></div>
+   <div><div class="ic">🚗</div><h3>Complete Car Solutions</h3><p>Accessories, protection, styling, and maintenance under one roof.</p></div>
+   <div><div class="ic">🤝</div><h3>Personal Attention</h3><p>We understand that every car owner has different needs.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section class="alt" id="gallery">
+ <div class="wrap">
+  <div class="sec-head"><p class="eyebrow">Gallery</p><h2>A Look at Our Work</h2><p>Replace these sample images with photos from your own workshop.</p></div>
+  <div class="gallery">
+   <figure class="big"><img loading="lazy" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80" alt="Modified sports car" onerror="this.style.display='none'"><figcaption>Modified Cars</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&w=600&q=80" alt="Alloy wheels" onerror="this.style.display='none'"><figcaption>Alloy Wheels</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&w=600&q=80" alt="Before and after painting" onerror="this.style.display='none'"><figcaption>Before &amp; After Painting</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=600&q=80" alt="PPF installation" onerror="this.style.display='none'"><figcaption>PPF Installation</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?auto=format&fit=crop&w=600&q=80" alt="Ceramic coating finish" onerror="this.style.display='none'"><figcaption>Ceramic Coating</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1507136566006-cfc505b114fc?auto=format&fit=crop&w=600&q=80" alt="Car interior" onerror="this.style.display='none'"><figcaption>Car Interiors</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=600&q=80" alt="Premium accessories" onerror="this.style.display='none'"><figcaption>Premium Accessories</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<!-- ===== TESTIMONIALS (sample content) ===== -->
+<section>
+ <div class="wrap">
+  <div class="sec-head"><p class="eyebrow">Reviews</p><h2>What Our Customers Say</h2></div>
+  <div class="grid">
+   <blockquote class="quote"><div class="stars" aria-label="5 stars">★★★★★</div><p>"The team helped me choose the perfect alloy wheels for my car. The installation was excellent, and the overall experience was smooth."</p><b>– Rahul M. (sample)</b></blockquote>
+   <blockquote class="quote"><div class="stars" aria-label="5 stars">★★★★★</div><p>"I got PPF installed on my new car. The finishing looks amazing, and the team explained everything clearly."</p><b>– Sneha P. (sample)</b></blockquote>
+   <blockquote class="quote"><div class="stars" aria-label="4 stars">★★★★☆</div><p>"Great service and quality accessories. I found everything I needed for my car in one place."</p><b>– Amit K. (sample)</b></blockquote>
+  </div>
+  <p class="note">These are sample testimonials. Replace them with genuine customer reviews before launch.</p>
+ </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="alt" id="contact">
+ <div class="wrap">
+  <div class="sec-head"><p class="eyebrow">Contact Us</p><h2>Let's Give Your Car the Upgrade It Deserves!</h2></div>
+  <div class="contact">
+   <div>
+    <ul class="info">
+     <li>📍<div><b>Address</b>[Your shop address, city, PIN code]</div></li>
+     <li>📞<div><b>Phone</b>[+91 00000 00000]</div></li>
+     <li>✉️<div><b>Email</b>[hello@yourdomain.com]</div></li>
+     <li>🕒<div><b>Opening Hours</b>Mon – Sat: 9:30 AM – 7:30 PM<br>Sunday: By appointment</div></li>
+    </ul>
+    <div class="map" role="img" aria-label="Google Maps placeholder">Google Maps embed goes here.<br>Paste your iframe code from Google Maps in place of this box.</div>
+    <a class="btn wa" href="https://wa.me/910000000000?text=Hi%20AK%20Garage%2C%20I%20have%20an%20enquiry" target="_blank" rel="noopener">💬 Chat on WhatsApp</a>
+   </div>
+   <!-- Static form: no backend, nothing is sent or stored -->
+   <form onsubmit="event.preventDefault();document.getElementById('fmsg').hidden=false;" aria-label="Enquiry form">
+    <label>Name<input type="text" required placeholder="Your name"></label>
+    <label>Phone Number<input type="tel" required placeholder="Your phone number"></label>
+    <label>Email<input type="email" placeholder="you@example.com"></label>
+    <label>Service<select><option>Alloy Wheels</option><option>Car Accessories</option><option>Car Painting</option><option>Car PPF</option><option>Detailing &amp; Ceramic Coating</option><option>Engine Oil &amp; Lubricants</option><option>Accessories Installation</option></select></label>
+    <label>Message<textarea rows="4" placeholder="Tell us about your car and what you need"></textarea></label>
+    <button class="btn" type="submit">Send Enquiry</button>
+    <p class="fnote">This demo form doesn't send or store anything yet. It needs a backend or form service to be connected. For now, please call or WhatsApp us.</p>
+    <p id="fmsg" class="fnote" hidden>Thanks! This is a demo form, so your details were not sent. Please contact us by phone or WhatsApp.</p>
+   </form>
+  </div>
+ </div>
+</section>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+ <div class="wrap">
+  <div class="fgrid">
+   <div><a href="#home" class="logo"><span class="mark">AK</span>AK <em>GARAGE</em></a><p style="margin-top:14px;font-size:.92rem">Car accessories, protection and care from people who genuinely love cars.</p>
+    <div class="social"><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Instagram">ig</a><a href="#" aria-label="YouTube">yt</a><a href="#" aria-label="X">x</a></div></div>
+   <div><h4>Quick Links</h4><ul><li><a href="#home">Home</a></li><li><a href="#about">About Us</a></li><li><a href="#accessories">Accessories</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#contact">Contact Us</a></li></ul></div>
+   <div><h4>Services</h4><ul><li><a href="#services">Car Painting</a></li><li><a href="#services">Car PPF</a></li><li><a href="#services">Detailing &amp; Ceramic</a></li><li><a href="#services">Engine Oil</a></li><li><a href="#services">Installation</a></li></ul></div>
+   <div><h4>Contact</h4><ul><li>[Your shop address]</li><li>[+91 00000 00000]</li><li>[hello@yourdomain.com]</li><li>Mon – Sat, 9:30 AM – 7:30 PM</li></ul></div>
+  </div>
+  <p class="copy">© <span id="yr">2026</span> AK Garage. All rights reserved.</p>
+ </div>
+</footer>
+
+<a id="wa-float" class="float" href="https://wa.me/910000000000" target="_blank" rel="noopener" aria-label="WhatsApp us">💬</a>
+<button id="top" class="float" aria-label="Back to top">↑</button>
+
+<!-- ===== MINIMAL JAVASCRIPT: mobile menu, back-to-top, year ===== -->
+<script>
+const menu=document.getElementById('menu'),burger=document.getElementById('burger'),top=document.getElementById('top');
+burger.addEventListener('click',()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o)});
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu.classList.remove('open')));
+window.addEventListener('scroll',()=>top.classList.toggle('show',scrollY>500));
+top.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
